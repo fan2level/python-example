@@ -1,0 +1,14 @@
+<bcreport created="2026-12-03 19:30:00">
+  <textcomp>
+    <lt><name>C:\dir_left\main.c</name></lt>
+    <rt><name>C:\dir_right\main.c</name></rt>
+    <linecomp status="same">
+      <lt linenum="1">int main(void) {</lt>
+      <rt linenum="1">int main(void) {</rt>
+    </linecomp>
+    <linecomp status="diff">
+      <lt linenum="2">    return 0;</lt>
+      <rt linenum="2">    return 1;</rt>
+    </linecomp>
+  </textcomp>
+</bcreport>
